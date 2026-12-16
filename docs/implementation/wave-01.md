@@ -9,3 +9,9 @@ Autorizada em 16/12/2026 após aprovação da fundação. O autor pediu uma pré
 - A revisão visual encontrou diferenças nos reflexos do piso, acabamento das ruínas, roupa e contorno da figura. Aprovação artística pendente.
 - TypeScript strict e nove testes passaram. A validação de queda usa metros, gravidade de 9,81 m/s² e tolerância absoluta de 0,1 mm. Os testes usam trajetórias sintéticas. A validação das transformações reais do Blender continua pendente.
 - Após aceite do quadro, implementar as quedas, medir as trajetórias, verificar apoio e continuidade, compor o áudio autorizado em cópia de saída e comparar com o trecho histórico. Onda aberta.
+
+## Segunda revisão estática
+
+Em 16/12/2026 foram avaliados ajustes de postura, materiais, relevo e profundidade atmosférica. O autor autorizou um teste de textura estática gerada somente por descrição. Nenhum arquivo do acervo foi enviado. A variante de controle é independente da textura. Ambas mantêm câmera, geometria e luz em comum.
+
+Dois PNGs RGB24 de 1920 × 1080 foram verificados com FFprobe, com hashes conferidos e inspeção visual em conjunto e em detalhe. O EEVEE usou 32 amostras, com passe separado de reflexão a seis amostras. O controle levou 46,83 s e a variante 47,42 s somando os dois passes, sem avisos de sombras. Recalcular reflexos após mudanças de cena. Fontes, artefatos, procedência e relatório detalhado permanecem locais. Aceite artístico pendente, sem animação.
