@@ -1,0 +1,52 @@
+<!doctype html><meta charset="utf-8" /><title>Studio</title>
+<script type="module">
+  try {
+    const THREE = await import('/three.module.js')
+    const spec = await (await fetch('/scene')).json()
+    const { width, height, durationFrames } = spec.video
+    const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true })
+    renderer.setSize(width, height)
+    renderer.outputColorSpace = THREE.SRGBColorSpace
+    const gl = renderer.getContext()
+    if (!(gl instanceof WebGL2RenderingContext)) throw Error('Requer WebGL 2')
+    const ext = gl.getExtension('WEBGL_debug_renderer_info')
+    const gpu = ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : 'indisponível'
+    const scene = new THREE.Scene()
+    scene.background = new THREE.Color(0x172433)
+    const camera = new THREE.PerspectiveCamera(38, width / height, 0.1, 100)
+    camera.position.set(3, 2, 4)
+    camera.lookAt(0, 0, 0)
+    const box = new THREE.Mesh(
+      new THREE.BoxGeometry(1.6, 1.6, 1.6),
+      new THREE.MeshStandardMaterial({ color: 0x28c7b8 }),
+    )
+    const key = new THREE.DirectionalLight(0xffffff, 3)
+    key.position.set(3, 5, 1)
+    scene.add(box, key, new THREE.AmbientLight(0xffffff, 0.5))
+    const times = [],
+      angles = [],
+      frames = []
+    for (let i = 0; i < durationFrames; i++) {
+      const start = performance.now()
+      box.rotation.y = (2 * Math.PI * spec.parameters.turns * i) / durationFrames
+      angles.push(box.rotation.y)
+      renderer.render(scene, camera)
+      frames.push(renderer.domElement.toDataURL('image/png').split(',')[1])
+      times.push(performance.now() - start)
+    }
+    await fetch('/done', {
+      method: 'POST',
+      body: JSON.stringify({
+        frames,
+        gpu,
+        times,
+        angles,
+        engine: THREE.REVISION,
+        color: 'sRGB',
+        browser: navigator.userAgent,
+      }),
+    })
+  } catch (error) {
+    await fetch('/done', { method: 'POST', body: JSON.stringify({ error: String(error) }) })
+  }
+</script>

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "neutral-cube",
+  "renderer": "three",
+  "seed": 0,
+  "video": {
+    "width": 320,
+    "height": 180,
+    "fps": {
+      "num": 24,
+      "den": 1
+    },
+    "durationFrames": 12
+  },
+  "timeline": {
+    "events": []
+  },
+  "assets": [],
+  "parameters": {
+    "turns": 0.25
+  }
+}
