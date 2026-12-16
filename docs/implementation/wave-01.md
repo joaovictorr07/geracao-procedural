@@ -21,3 +21,12 @@ Dois PNGs RGB24 de 1920 × 1080 foram verificados com FFprobe, com hashes confer
 O autor pediu aprofundar o ambiente e o piso com materiais estáticos. Foram geradas duas imagens de superfície por descrição, sem envio de referências privadas. A revisão acrescentou relevo, fraturas, camadas de profundidade, luz rasante e reflexão recalculada. O primeiro ensaio parou por referência a um nó de geometria removido durante a reconstrução do material. A versão final cria a entrada explicitamente.
 
 O Blender produziu o reflexo em 26,70 s e a imagem em 57,70 s, com 12 e 48 amostras respectivamente. FFprobe confirmou PNG RGB24 em 1920 × 1080. A reabertura da cena confirmou a câmera, a pose das 22 malhas da figura, quatro imagens incorporadas e ausência de animação nos objetos. As comparações e fontes específicas permanecem privadas. A reflexão é própria do quadro estático. A aprovação artística segue pendente.
+
+## Primeira prova animada
+
+O autor aprovou a terceira revisão estática e autorizou a animação em 16/12/2026. A aprovação da imagem não se estende ao vídeo. A composição foi produzida em cópia, preservando a cena aprovada e os originais.
+
+- A câmera, os apoios e a figura provisória permaneceram fixos. A inspeção inicial encontrou fragmentos ocultos. A cópia passou a destacar partes da superfície visível na região prevista.
+- As transformações medidas no Blender passaram na verificação independente de queda livre em todos os quadros. A composição preserva áreas imóveis e reutiliza o último estado após cada queda. O ambiente refletido é estático. O efeito de reflexão diminui nas placas em queda.
+- Verificados os quadros RGB decodificados do master e o PCM de todas as entregas contra as fontes. A compressão AAC experimental excedeu o limite digital. As versões de avaliação usam PCM no MOV e FLAC no MP4, sem redução de ganho. O áudio FLAC em MP4 exige suporte do reprodutor.
+- TypeScript strict e nove testes passaram. A comparação visual local com a montagem anterior é silenciosa, alinhada pela entrada de cada take. Não houve validação por escuta ou aceite artístico do vídeo. Os arquivos, comandos e hashes permanecem no relatório privado. Onda aberta.
