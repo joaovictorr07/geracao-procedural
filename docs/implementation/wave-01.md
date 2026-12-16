@@ -15,3 +15,9 @@ Autorizada em 16/12/2026 após aprovação da fundação. O autor pediu uma pré
 Em 16/12/2026 foram avaliados ajustes de postura, materiais, relevo e profundidade atmosférica. O autor autorizou um teste de textura estática gerada somente por descrição. Nenhum arquivo do acervo foi enviado. A variante de controle é independente da textura. Ambas mantêm câmera, geometria e luz em comum.
 
 Dois PNGs RGB24 de 1920 × 1080 foram verificados com FFprobe, com hashes conferidos e inspeção visual em conjunto e em detalhe. O EEVEE usou 32 amostras, com passe separado de reflexão a seis amostras. O controle levou 46,83 s e a variante 47,42 s somando os dois passes, sem avisos de sombras. Recalcular reflexos após mudanças de cena. Fontes, artefatos, procedência e relatório detalhado permanecem locais. Aceite artístico pendente, sem animação.
+
+## Terceira revisão estática
+
+O autor pediu aprofundar o ambiente e o piso com materiais estáticos. Foram geradas duas imagens de superfície por descrição, sem envio de referências privadas. A revisão acrescentou relevo, fraturas, camadas de profundidade, luz rasante e reflexão recalculada. O primeiro ensaio parou por referência a um nó de geometria removido durante a reconstrução do material. A versão final cria a entrada explicitamente.
+
+O Blender produziu o reflexo em 26,70 s e a imagem em 57,70 s, com 12 e 48 amostras respectivamente. FFprobe confirmou PNG RGB24 em 1920 × 1080. A reabertura da cena confirmou a câmera, a pose das 22 malhas da figura, quatro imagens incorporadas e ausência de animação nos objetos. As comparações e fontes específicas permanecem privadas. A reflexão é própria do quadro estático. A aprovação artística segue pendente.
