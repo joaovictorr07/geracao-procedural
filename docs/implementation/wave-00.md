@@ -1,6 +1,6 @@
 # Onda 00 · Fundação e descoberta
 
-16/12/2026 · Fundação técnica executada. Aguardando avaliação do autor. Nenhuma onda criativa iniciada.
+16/12/2026 · Onda 00 aprovada pelo autor na conversa, entrega f2e5bbf. Início da Onda 01 autorizado.
 
 ## Entrega
 
@@ -33,4 +33,4 @@ Cena JSON, PNGs e MP4 somaram 53.014 bytes por job Three e 652.191 por job EEVEE
 
 A estação passou nas provas mínimas. Ainda não há evidência de desempenho para cenas complexas, 1080p em produção, rig, física ou composição musical. Os testes de áudio cobrem aritmética de tempo. A recuperação atual repete o job em outro UUID. Cache incremental e aprovação editorial persistente ficam para a infraestrutura posterior. O job conserva as marcações humanas pendentes até revisão formal.
 
-Próxima etapa proposta após autorização explícita: prova independente da frente autoral, com revisão das referências privadas, enquadramento e trajetória antes de qualquer expansão. Não alterar a montagem anterior.
+Próxima etapa autorizada: prova independente da frente autoral, com revisão das referências privadas, enquadramento e trajetória antes de qualquer expansão. Não alterar a montagem anterior.
